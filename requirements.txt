@@ -1,0 +1,4 @@
+pygame
+
+# If using python3.13 or 3.14, install
+# pygame-ce
